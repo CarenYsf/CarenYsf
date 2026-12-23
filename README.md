@@ -3,7 +3,7 @@
 ### Studies
 
 <p>
-  <img src="assets/edu-x.svg" alt="Cybersecurity, master's, École Polytechnique (X)" width="49%">
+  <img src="assets/edu-masters.svg" alt="Cybersecurity, master's degree, École Polytechnique (X)" width="49%">
   <img src="assets/edu-lau.svg" alt="Computer Engineering, undergraduate degree, Lebanese American University (LAU)" width="49%">
 </p>
 
