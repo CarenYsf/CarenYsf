@@ -1,4 +1,4 @@
-<img src="assets/header.svg" alt="Caren Youssef. Computer engineering, then cybersecurity" width="100%">
+<img src="assets/header.svg" alt="Caren Youssef. Computer engineering and cybersecurity" width="100%">
 
 ### Studies
 
