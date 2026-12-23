@@ -10,6 +10,7 @@
 ### Tools
 
 ![Python](https://img.shields.io/badge/Python-3572A5?style=for-the-badge&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-B0452A?style=for-the-badge)
 ![C#](https://img.shields.io/badge/C%23-178600?style=for-the-badge)
 ![D3.js](https://img.shields.io/badge/D3.js-B5541C?style=for-the-badge&logo=d3&logoColor=white)
 ![Terraform](https://img.shields.io/badge/Terraform-6B46C1?style=for-the-badge&logo=terraform&logoColor=white)
