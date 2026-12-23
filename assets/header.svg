@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="Caren Youssef. Computer engineering, then cybersecurity" font-family="'Segoe UI',Inter,-apple-system,'Helvetica Neue',Arial,sans-serif"><defs><clipPath id="r"><rect width="1200" height="320" rx="20"/></clipPath></defs><g clip-path="url(#r)">
+<rect width="1200" height="320" fill="#d9ecf2"/><circle cx="960" cy="150" r="78" fill="#ffe1b0"/>
+<path d="M0 210C200 165 400 185 640 205S1000 220 1200 160V320H0Z" fill="#8fc4d4"/>
+<path d="M0 250C240 215 480 240 720 250S1040 245 1200 215V320H0Z" fill="#3f8fa5"/>
+<path d="M0 285C260 255 520 280 760 285S1060 285 1200 262V320H0Z" fill="#11678f"/>
+<text x="64" y="104" font-size="64" font-weight="700" fill="#12232d" >Caren Youssef</text><text x="66" y="152" font-size="28" font-weight="400" fill="#23414f" >Computer engineering, then cybersecurity</text></g></svg>
